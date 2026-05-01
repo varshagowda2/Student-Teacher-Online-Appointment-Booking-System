@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Registration</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="app-shell">
+    <div class="container py-5">
+        <div class="row g-4 align-items-stretch">
+            <div class="col-lg-5">
+                <div class="hero-panel h-100">
+                    <span class="eyebrow">Student-Teacher Booking</span>
+                    <h1>Schedule academic meetings without the chaos.</h1>
+                    <p>Students can request appointments, teachers can publish slots, and admins can keep every registration and booking under control.</p>
+                    <div class="hero-links">
+                        <a class="btn btn-light" href="student-dashboard.html">Student Dashboard</a>
+                        <a class="btn btn-outline-light" href="teacher-dashboard.html">Teacher Dashboard</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="row g-4">
+                    <div class="col-md-6"><div class="card shadow-sm border-0 h-100"><div class="card-body p-4"><h2 class="h4 mb-3">Student Registration</h2><form id="registerForm"><div class="mb-3"><label class="form-label">Full Name</label><input type="text" name="name" class="form-control" required></div><div class="mb-3"><label class="form-label">Email</label><input type="email" name="email" class="form-control" required></div><div class="mb-3"><label class="form-label">Password</label><input type="password" name="password" class="form-control" required></div><button type="submit" class="btn btn-primary w-100">Register</button></form><div id="registerAlert" class="alert d-none mt-3"></div></div></div></div>
+                    <div class="col-md-6"><div class="card shadow-sm border-0 h-100"><div class="card-body p-4"><h2 class="h4 mb-3">Login</h2><form id="loginForm"><div class="mb-3"><label class="form-label">Role</label><select name="role" class="form-select" required><option value="student">Student</option><option value="teacher">Teacher</option><option value="admin">Admin</option></select></div><div class="mb-3"><label class="form-label">Email / Username</label><input type="text" name="identifier" class="form-control" required></div><div class="mb-3"><label class="form-label">Password</label><input type="password" name="password" class="form-control" required></div><button type="submit" class="btn btn-dark w-100">Login</button></form><div id="loginAlert" class="alert d-none mt-3"></div><div class="mt-3 small text-muted">Admin login uses username. Student and teacher login use email.</div></div></div></div>
+                    <div class="col-12"><div class="card border-0 shadow-sm"><div class="card-body p-4"><h2 class="h5">Quick Access</h2><div class="d-flex flex-wrap gap-2"><a class="btn btn-outline-primary" href="book-appointment.html">Book Appointment</a><a class="btn btn-outline-secondary" href="admin-dashboard.html">Admin Panel</a></div></div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+﻿:root {
+    --brand-ink: #17324d;
+    --brand-sky: #d8ebff;
+    --brand-gold: #f0b429;
+    --surface: #ffffff;
+}
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #eef4fb 0%, #fdfdfb 100%);
+    color: #1f2937;
+}
+.app-shell { min-height: 100vh; }
+.hero-panel { background: linear-gradient(160deg, #17324d, #2d5f87); color: #fff; border-radius: 1.5rem; padding: 2rem; box-shadow: 0 1.5rem 3rem rgba(23, 50, 77, 0.18); }
+.hero-panel h1 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.05; margin: 1rem 0; }
+.eyebrow { display: inline-block; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.78rem; padding: 0.4rem 0.75rem; border-radius: 999px; background: rgba(255, 255, 255, 0.14); }
+.hero-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.dashboard-bg { background: radial-gradient(circle at top right, #e2f0ff, transparent 28%), linear-gradient(180deg, #f3f6fa 0%, #ffffff 100%); min-height: 100vh; }
+.summary-card, .slot-card { border-radius: 1rem; }
+.slot-card { border: 1px solid #dbe4ee; padding: 1rem; background: var(--surface); }
+.status-pill { text-transform: capitalize; }
